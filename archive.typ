@@ -24,7 +24,7 @@ The Archive contains many entrances spread all throughout the land. They can be 
 Directions for a particular item must first be acquired to make use of the Archive. Supernatural sources struggle to Divine information outright, but have had success dreaming of the location in the Archive which holds it. Yet even the best directions dictate weeks of travel.
 
 == Noted exploitable sites
-- Library: The unique types of locations are interspersed with hallways of hexagonal libraries described above. They also contain Librarians, all kinds of dolls, which seem to take care of the shelves. They pass peacefully when full silence is upheld, but reactly quite aggressively to even a little disturbance. 
+- Library: The unique types of locations are interspersed with hallways of hexagonal libraries described above. They also contain Librarians, all kinds of dolls, which seem to take care of the shelves. They pass peacefully when full silence is upheld, but reactly quite aggressively to even a small disturbance. 
 - Movie Theater: Towers of thousands of floors running the same movie in different languages. Included among them are the Cursed Tongues which none born this Generation could hear and tell tale of. 
 - Display cases: Oppressively tall display cases in which all manner of creature is pinned to linen wall like a butterfly. Worryingly, some seem to have escaped.
 
@@ -34,7 +34,7 @@ Directions for a particular item must first be acquired to make use of the Archi
   align: (left, right),
   gutter: 5pt,
   box()[
-Note: irregular architecture of the Archive must mean it does not tile, and thus, must have empty space between the rooms. None have braved to inquire what fills the in-between],
+Note: irregular architecture of the Archive must mean it does not tile, and thus, must have empty space between the rooms. None have braved to inquire what fills the in-between.],
   vowels-3d("", rotation: 30, tilt: 15, width: 2, height: 2, scale: 0.6)
 )
 
